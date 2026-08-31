@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { RefreshCw, ArrowDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { Navigation } from './components/Navigation';
 import { StoryTray } from './components/StoryTray';
 import { PostCard } from './components/PostCard';
@@ -957,6 +958,7 @@ export default function App() {
         />
       )}
       </div>
+      <Analytics />
     </div>
   );
 }

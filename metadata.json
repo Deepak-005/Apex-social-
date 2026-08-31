@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Social",
+  "description": "Full-stack 2026 Social Media Platform featuring Feeds, Stories, Reels, Real-time Chat, WebRTC Calls, AI Moderation & Captioning, and comprehensive Admin Panel.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

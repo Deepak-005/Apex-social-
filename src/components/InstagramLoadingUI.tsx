@@ -50,11 +50,11 @@ export const InstagramSplashScreen: React.FC<{ fadeOut?: boolean }> = ({ fadeOut
 
       {/* Bottom Footer Branding */}
       <div className="flex flex-col items-center gap-1.5 text-slate-400">
-        <span className="text-xs uppercase tracking-widest font-semibold text-slate-400/80">from</span>
+        <span className="text-xs uppercase tracking-widest font-semibold text-slate-400/80">BY</span>
         <div className="flex items-center gap-1.5 text-slate-700 dark:text-slate-300 font-bold text-sm tracking-wide">
           <Sparkles className="w-4 h-4 text-purple-600 animate-spin" style={{ animationDuration: '3s' }} />
           <span className="bg-gradient-to-r from-purple-600 via-pink-600 to-rose-500 bg-clip-text text-transparent">
-            AI STUDIO
+            AI
           </span>
         </div>
       </div>
